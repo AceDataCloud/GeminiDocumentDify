@@ -5,7 +5,7 @@ Read a PDF, PNG or JPEG in a Dify Workflow and return named fields as typed JSON
 ## Setup
 
 1. Install the plugin in Dify 1.17.1 or later.
-2. Add an [Ace Data Cloud General application key](https://platform.acedata.cloud/console/applications) that supports Gemini and the read-only model catalog. Paste the key without an authorization header or Bearer prefix.
+2. Add an [Ace Data Cloud General application key](https://platform.acedata.cloud/console/applications) that supports Gemini and the read-only model catalog. On the **General Application** card, if no key is shown, select **Create API Key**, then copy the key shown. For a separate key, use **Manage Keys → Create**. Paste the key without an authorization header or Bearer prefix.
 3. Add **Extract Typed Document Fields** to a Workflow. Bind standard base64 document bytes from an upstream workflow or webhook variable. Select PDF, PNG or JPEG as the format, then supply the field type map. The source repository includes an importable [example workflow](https://github.com/AceDataCloud/GeminiDocumentDify/tree/main/examples).
 
 Pass inline base64 bytes up to 4 MiB decoded. The usual integration is a webhook or an upstream workflow that already has the document bytes. The field type map uses 1–12 keys and the types string, integer, number and boolean. For example:
