@@ -1,5 +1,7 @@
 # Gemini Document Fields by Ace Data Cloud
 
+> **Retired standalone Dify plugin.** Standalone Dify development and new submissions have ended. Existing installations can continue using the original plugin. The last author package is [v0.1.2](https://github.com/AceDataCloud/GeminiDocumentDify/releases/tag/v0.1.2) and remains available for workspaces that allow local installation. Export existing drafts and check the required document field definitions and output types before replacing the extraction step. Users who need its current contract can retain the pinned plugin.
+
 Read a PDF, PNG or JPEG in a Dify Workflow and return named fields as typed JSON. A workflow can use this to capture reference numbers or quantities from incoming documents. The tool uses the native Gemini API to interpret page layout and visible text and validates the returned types before handing them to the next node.
 
 ## Setup
